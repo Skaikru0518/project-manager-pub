@@ -17,8 +17,10 @@ Check out the live demo: [https://project-manager-skaikru.vercel.app](https://pr
 
 ### Task Management
 - Weekly task system organized by days of the week
+- Bulk task upload via JSON files for quick planning
 - Drag & drop task reordering
 - Assign tasks to specific team members
+- Mark tasks as urgent with visual indicators
 - Track task completion status
 - Filter and search tasks across all projects
 
@@ -103,6 +105,39 @@ Setup is straightforward and takes about 10 minutes:
 6. Start building!
 
 Complete setup instructions are included in the documentation.
+
+## Bulk Task Upload
+
+Save time with the bulk task upload feature! Upload multiple tasks at once using a simple JSON file format.
+
+**How it works:**
+1. Click "Bulk Upload" on any project page
+2. Upload a JSON file with your tasks
+3. Preview the tasks before creating them
+4. All tasks are created instantly for the current week
+
+**JSON Format Example:**
+```json
+{
+  "tasks": [
+    {
+      "title": "Team meeting preparation",
+      "description": "Prepare slides and agenda",
+      "dayOfWeek": 0,
+      "isUrgent": false
+    },
+    {
+      "title": "Urgent bug fix",
+      "dayOfWeek": 2,
+      "isUrgent": true
+    }
+  ]
+}
+```
+
+**Day numbers:** 0=Monday, 1=Tuesday, 2=Wednesday, 3=Thursday, 4=Friday, 5=Saturday, 6=Sunday
+
+Perfect for planning your entire week in advance!
 
 ## Use Cases
 
